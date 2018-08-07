@@ -1,1 +1,1 @@
-# MQTT
+Info, tricks and tips on implementing MQTT (Hardware or software)
