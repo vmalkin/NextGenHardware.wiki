@@ -7,3 +7,5 @@ _If we need something, just add to the list. A URL with a price/supplier would b
 - extra [LoRa modules](https://nicegear.nz/product/adafruit-feather-m0-with-rfm95-lora-radio-900mhz) $61
 
 - [Raspberry Pi](https://nicegear.nz/search/?q=raspberry+pi) $depends...
+
+- Solar panels??
