@@ -9,3 +9,5 @@ _If we need something, just add to the list. A URL with a price/supplier would b
 - [Raspberry Pi](https://nicegear.nz/search/?q=raspberry+pi) $depends...
 
 - Solar panels??
+
+- helium and balloons for small-scale lora balloon-sat?????
