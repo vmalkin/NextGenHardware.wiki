@@ -15,3 +15,5 @@ _If we need something, just add to the list. A URL with a price/supplier would b
 - [Atmel CPU](https://nicegear.nz/product/atmega328-with-arduino-optiboot-uno)
 
 - [Arduino Min](https://www.aliexpress.com/store/product/Free-Shipping-1PCS-LOT-For-arduino-Nano-3-0-Atmel-ATmega328-Mini-USB-Board/2138141_32761493152.html?spm=2114.search0104.3.1.eb302119cfryw5&ws_ab_test=searchweb0_0,searchweb201602_5_10152_10151_10065_10344_10068_10547_10342_10343_5012915_10340_10548_10341_10696_5013115_10084_10083_10618_5013015_10307_10059_100031_5013215_10103_10624_10623_10622_10621_10620,searchweb201603_2,ppcSwitch_5&algo_expid=d5a3ebec-363f-40ee-9fd0-3faa02594e32-0&algo_pvid=d5a3ebec-363f-40ee-9fd0-3faa02594e32&priceBeautifyAB=0)
+
+- ELECHOUSE Voice Recognition Module V3 (https://www.aliexpress.com/item/1set-Speed-Recognition-Voice-Recognition-Module-V3/32845713098.html?spm=2114.search0104.8.4.3b45fe245gb8rE&priceBeautifyAB=0)
