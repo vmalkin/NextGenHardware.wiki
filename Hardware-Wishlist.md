@@ -12,4 +12,4 @@ _If we need something, just add to the list. A URL with a price/supplier would b
 
 - helium and balloons for small-scale lora balloon-sat?????
 
-- Atmel cpu's 
+- [Atmel CPU](https://nicegear.nz/product/atmega328-with-arduino-optiboot-uno)
