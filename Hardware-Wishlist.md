@@ -11,3 +11,5 @@ _If we need something, just add to the list. A URL with a price/supplier would b
 - Solar panels??
 
 - helium and balloons for small-scale lora balloon-sat?????
+
+- Atmel cpu's 
