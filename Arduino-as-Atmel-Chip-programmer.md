@@ -1,0 +1,1 @@
+Use an arduino to burn code to an Atmel processor - you dont need to build your project around an arduino and it's board, just mount an Atmel processor on your own PCB : [Maker pro](https://maker.pro/arduino/tutorial/how-to-make-a-permanent-circuit-board-to-shrink-arduino-projects)
