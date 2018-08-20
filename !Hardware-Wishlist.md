@@ -14,3 +14,5 @@ _If we need something, just add to the list. A URL with a price/supplier would b
 - [x] [ELECHOUSE Voice Recognition Module V3](https://www.aliexpress.com/item/1set-Speed-Recognition-Voice-Recognition-Module-V3/32845713098.html?spm=2114.search0104.8.4.3b45fe245gb8rE&priceBeautifyAB=0) - **<-- Order shipped**
 
 - [ ] Arduinos w/ethernet
+- [ ] basic electronics components (resistors, capacitors, diodes, LEDs, transistors, clock crystals)
+- [ ] Breadboards
