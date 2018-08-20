@@ -1,17 +1,17 @@
 _If we need something, just add to the list. A URL with a price/supplier would be handy!_
 
 **note** - until we get sufficient reserve of parts built up, you'll need to account for possible one to two week delay for ordering. We also don't have an unlimited budget
+- [x] [Atmel CPU](https://nicegear.nz/product/atmega328-with-arduino-optiboot-uno) - **<-- in secret stash**
+- [x] [Arduino Min](https://www.aliexpress.com/store/product/Free-Shipping-1PCS-LOT-For-arduino-Nano-3-0-Atmel-ATmega328-Mini-USB-Board/2138141_32761493152.html?spm=2114.search0104.3.1.eb302119cfryw5ws_ab_test=searchweb0_0,searchweb201602_5_10152_10151_10065_10344_10068_10547_10342_10343_5012915_10340_10548_10341_10696_5013115_10084_10083_10618_5013015_10307_10059_100031_5013215_10103_10624_10623_10622_10621_10620,searchweb201603_2,ppcSwitch_5&algo_expid=d5a3ebec-363f-40ee-9fd0-3faa02594e32-0&algo_pvid=d5a3ebec-363f-40ee-9fd0-3faa02594e32&priceBeautifyAB=0) - **<-- Order Shipped!**
 
+- [x] [ELECHOUSE Voice Recognition Module V3](https://www.aliexpress.com/item/1set-Speed-Recognition-Voice-Recognition-Module-V3/32845713098.html?spm=2114.search0104.8.4.3b45fe245gb8rE&priceBeautifyAB=0) - **<-- Order shipped**
 - [ ] [Yamaha BB434](https://www.google.co.nz/search?q=bb434&oq=bb434&aqs=chrome..69i57j0l5.1847j0j1&sourceid=chrome&ie=UTF-8) US$499.99 **<-- only purchase if we're very well behaved...**
 
 - [ ] extra [LoRa modules](https://nicegear.nz/product/adafruit-feather-m0-with-rfm95-lora-radio-900mhz) $61
 - [ ] [Raspberry Pi](https://nicegear.nz/search/?q=raspberry+pi) $depends...
 - [ ] Solar panels??
 - [ ] <del>helium and balloons for small-scale lora balloon-sat?????</del> OR fee to hitch a ride?? Throw out of a plane??
-- [x] [Atmel CPU](https://nicegear.nz/product/atmega328-with-arduino-optiboot-uno) - **<-- in secret stash**
-- [x] [Arduino Min](https://www.aliexpress.com/store/product/Free-Shipping-1PCS-LOT-For-arduino-Nano-3-0-Atmel-ATmega328-Mini-USB-Board/2138141_32761493152.html?spm=2114.search0104.3.1.eb302119cfryw5ws_ab_test=searchweb0_0,searchweb201602_5_10152_10151_10065_10344_10068_10547_10342_10343_5012915_10340_10548_10341_10696_5013115_10084_10083_10618_5013015_10307_10059_100031_5013215_10103_10624_10623_10622_10621_10620,searchweb201603_2,ppcSwitch_5&algo_expid=d5a3ebec-363f-40ee-9fd0-3faa02594e32-0&algo_pvid=d5a3ebec-363f-40ee-9fd0-3faa02594e32&priceBeautifyAB=0) - **<-- Order Shipped!**
 
-- [x] [ELECHOUSE Voice Recognition Module V3](https://www.aliexpress.com/item/1set-Speed-Recognition-Voice-Recognition-Module-V3/32845713098.html?spm=2114.search0104.8.4.3b45fe245gb8rE&priceBeautifyAB=0) - **<-- Order shipped**
 
 - [ ] Arduinos w/ethernet
 - [ ] basic electronics components (resistors, capacitors, diodes, LEDs, transistors, clock crystals)
