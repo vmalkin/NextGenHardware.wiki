@@ -7,7 +7,7 @@ _If we need something, just add to the list. A URL with a price/supplier would b
 - [x] [ELECHOUSE Voice Recognition Module V3](https://www.aliexpress.com/item/1set-Speed-Recognition-Voice-Recognition-Module-V3/32845713098.html?spm=2114.search0104.8.4.3b45fe245gb8rE&priceBeautifyAB=0) - **<-- Order shipped**
 - [ ] [Yamaha BB434](https://www.google.co.nz/search?q=bb434&oq=bb434&aqs=chrome..69i57j0l5.1847j0j1&sourceid=chrome&ie=UTF-8) US$499.99 **<-- only purchase if we're very well behaved...**
 
-- [ ] extra [LoRa modules](https://nicegear.nz/product/adafruit-feather-m0-with-rfm95-lora-radio-900mhz) $61
+- [ ] extra [LoRa modules](https://nicegear.nz/product/adafruit-feather-m0-with-rfm95-lora-radio-900mhz) **<-- Shipment in NZ**
 - [ ] [Raspberry Pi](https://nicegear.nz/search/?q=raspberry+pi) $depends...
 - [ ] Solar panels??
 - [ ] <del>helium and balloons for small-scale lora balloon-sat?????</del> OR fee to hitch a ride?? Throw out of a plane??
