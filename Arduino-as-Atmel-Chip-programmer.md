@@ -1,3 +1,3 @@
 Use an arduino to burn code to another Atmel processor - you dont need to build your project around an arduino and it's board, just mount an Atmel processor on your own PCB : [Maker pro](https://maker.pro/arduino/tutorial/how-to-make-a-permanent-circuit-board-to-shrink-arduino-projects)
 
-Also [here](https://breadboards.co.nz/blogs/tips-and-how-tos/how-to-setting-up-the-arduino-ide-to-program-avr-microcontrollers)
+Also [here](https://breadboards.co.nz/blogs/tips-and-how-tos/how-to-setting-up-the-arduino-ide-to-program-avr-microcontrollers) at breadboards.co.nz
