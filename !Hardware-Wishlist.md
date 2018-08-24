@@ -17,3 +17,4 @@ _If we need something, just add to the list. A URL with a price/supplier would b
 - [ ] basic electronics components (resistors, capacitors, diodes, LEDs, transistors, clock crystals)
 - [ ] Breadboards
 - [ ] Bluetooth modules
+- [ ] MP# for [Arduino](https://nicegear.nz/product/dfplayer-a-mini-mp3-player)
