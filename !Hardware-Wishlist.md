@@ -18,7 +18,8 @@ _If we need something, just add to the list. A URL with a price/supplier would b
 - [ ] Breadboards
 
 ***
-### Stuff to order from Rob NOW
+### Stuff to order from NiceGear - Rob
 - [ ] Bluetooth modules
 - [ ] MP# for [Arduino](https://nicegear.nz/product/dfplayer-a-mini-mp3-player)
+- [ ] [Arduino Pro Mini](https://nicegear.nz/product/adafruit-metro-mini-328-5v-16mhz)
 ***
