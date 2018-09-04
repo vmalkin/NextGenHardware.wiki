@@ -16,7 +16,9 @@ _If we need something, just add to the list. A URL with a price/supplier would b
 - [ ] Arduinos w/ethernet
 - [ ] basic electronics components (resistors, capacitors, diodes, LEDs, transistors, clock crystals)
 - [ ] Breadboards
-
+- [ ] [RFID Reader](https://nicegear.nz/product/rfid-reader-id12-125-khz)
+- [ ] [RFID Card](https://nicegear.nz/product/credit-card-rfid-tag)
+- [ ] [Controllable Lock](https://learn.adafruit.com/secret-knock-activated-drawer-lock/parts-and-tools)
 ***
 ### Stuff to order from NiceGear - Rob
 - [ ] Bluetooth modules
