@@ -24,7 +24,7 @@ mecha4makers.co.nz
 - [ ] [Controllable Lock](https://learn.adafruit.com/secret-knock-activated-drawer-lock/parts-and-tools)
 ***
 ### Stuff to order from NiceGear - Rob
-- [ ] Bluetooth modules
-- [ ] MP# for [Arduino](https://nicegear.nz/product/dfplayer-a-mini-mp3-player)
-- [ ] [Arduino Pro Mini](https://nicegear.nz/product/adafruit-metro-mini-328-5v-16mhz)
+- [ ] Bluetooth modules <-- ordered
+- [x] <del>MP3 for [Arduino](https://nicegear.nz/product/dfplayer-a-mini-mp3-player)</del> <-- Arrived
+- [x] <del>[Arduino Pro Mini](https://nicegear.nz/product/adafruit-metro-mini-328-5v-16mhz)</del> <-- arrived
 ***
