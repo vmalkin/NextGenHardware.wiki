@@ -1,4 +1,7 @@
 _If we need something, just add to the list. A URL with a price/supplier would be handy!_
+Suppliers that are in NZ:
+Nicegear.co.nz
+mecha4makers.co.nz
 
 **note** - until we get sufficient reserve of parts built up, you'll need to account for possible one to two week delay for ordering. We also don't have an unlimited budget
 - [x] <del>[Atmel CPU](https://nicegear.nz/product/atmega328-with-arduino-optiboot-uno) - **<-- in secret stash**</del>
