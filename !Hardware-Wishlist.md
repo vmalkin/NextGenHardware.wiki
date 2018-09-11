@@ -25,6 +25,7 @@ mecha4makers.co.nz
 - [ ] [Controllable Lock](https://learn.adafruit.com/secret-knock-activated-drawer-lock/parts-and-tools)
 - [ ] [BME280 Atmospheric sensor](https://nicegear.nz/product/sparkfun-atmospheric-sensor-breakout-bme280)
 - [ ] [MMA8452q Accelerometer](https://nicegear.nz/product/triple-axis-accelerometer-breakout-mma8452q)
+- [ ] [SparkFun 9 Degrees of Freedom IMU Breakout - LSM9DS1](https://nicegear.nz/product/sparkfun-9-degrees-of-freedom-imu-breakout-lsm9ds1)
 ***
 ### Stuff to order from NiceGear - Rob
 - [x] <del>Bluetooth modules</del> <-- Arrived
