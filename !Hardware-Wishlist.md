@@ -29,7 +29,7 @@ mecha4makers.co.nz
 - [x] <del>MP3 for [Arduino](https://nicegear.nz/product/dfplayer-a-mini-mp3-player)</del> <-- Arrived
 - [x] <del>[Arduino Pro Mini](https://nicegear.nz/product/adafruit-metro-mini-328-5v-16mhz)</del> <-- arrived
 ***
-## NextGen Starter pack
+## NextGen Starter pack - $600 at NZ retail prices!
 * Arduino/Ethernet board - $80
 * Arduino/LoRa board - $60
 * Wireless modules: bluetooth, wifi (incl Xbee?), NodeMCUs were a pain in the butt - $100
