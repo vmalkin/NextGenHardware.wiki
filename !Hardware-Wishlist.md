@@ -23,6 +23,8 @@ mecha4makers.co.nz
 - [ ] [RFID Reader](https://nicegear.nz/product/rfid-reader-id12-125-khz)
 - [ ] [RFID Card](https://nicegear.nz/product/credit-card-rfid-tag)
 - [ ] [Controllable Lock](https://learn.adafruit.com/secret-knock-activated-drawer-lock/parts-and-tools)
+- [ ] [BME280 Atmospheric sensor](https://nicegear.nz/product/sparkfun-atmospheric-sensor-breakout-bme280)
+- [ ] [MMA8452q Accelerometer](https://nicegear.nz/product/triple-axis-accelerometer-breakout-mma8452q)
 ***
 ### Stuff to order from NiceGear - Rob
 - [x] <del>Bluetooth modules</del> <-- Arrived
