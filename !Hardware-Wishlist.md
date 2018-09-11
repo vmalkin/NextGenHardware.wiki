@@ -34,6 +34,8 @@ mecha4makers.co.nz
 * Arduino/LoRa board
 * Wireless modules: bluetooth, wifi (incl Xbee?), NodeMCUs were a pain in the butt
 * RPi v3
+* MicroSD card and a reader
+* MicroBIT
 * ATMega processors and ISP programmer
 * Misc simple sensors
 * Assorted cables.
