@@ -29,3 +29,12 @@ mecha4makers.co.nz
 - [x] <del>MP3 for [Arduino](https://nicegear.nz/product/dfplayer-a-mini-mp3-player)</del> <-- Arrived
 - [x] <del>[Arduino Pro Mini](https://nicegear.nz/product/adafruit-metro-mini-328-5v-16mhz)</del> <-- arrived
 ***
+## NextGen Starter pack
+* Arduino/Ethernet board
+* Arduino/LoRa board
+* Wireless modules: bluetooth, wifi (incl Xbee?), NodeMCUs were a pain in the butt
+* RPi v3
+* ATMega processors and ISP programmer
+* Misc simple sensors
+* Assorted cables.
+* Large breadboards
