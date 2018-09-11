@@ -30,13 +30,12 @@ mecha4makers.co.nz
 - [x] <del>[Arduino Pro Mini](https://nicegear.nz/product/adafruit-metro-mini-328-5v-16mhz)</del> <-- arrived
 ***
 ## NextGen Starter pack
-* Arduino/Ethernet board
-* Arduino/LoRa board
-* Wireless modules: bluetooth, wifi (incl Xbee?), NodeMCUs were a pain in the butt
-* RPi v3
-* MicroSD card and a reader
-* MicroBIT
-* ATMega processors and ISP programmer
-* Misc simple sensors
-* Assorted cables.
-* Large breadboards
+* Arduino/Ethernet board - $80
+* Arduino/LoRa board - $60
+* Wireless modules: bluetooth, wifi (incl Xbee?), NodeMCUs were a pain in the butt - $100
+* RPi v3 - $70
+* MicroSD card - $10
+* ATMega processors and ISP Shield - $10 + $35
+* Misc simple sensors - $100
+* Assorted cables - $50
+* Large breadboards - $20
