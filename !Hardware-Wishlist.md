@@ -32,6 +32,7 @@ mecha4makers.co.nz
 - [x] <del>Bluetooth modules</del> <-- Arrived
 - [x] <del>MP3 for [Arduino](https://nicegear.nz/product/dfplayer-a-mini-mp3-player)</del> <-- Arrived
 - [x] <del>[Arduino Pro Mini](https://nicegear.nz/product/adafruit-metro-mini-328-5v-16mhz)</del> <-- arrived
+- [x] 5v/3v logic converter
 ***
 ## NextGen Starter pack - $600 at NZ retail prices!
 * Arduino/Ethernet board - $80
