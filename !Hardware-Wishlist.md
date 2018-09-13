@@ -30,6 +30,7 @@ mecha4makers.co.nz
 - [ ] [LoRa Module](https://nicegear.nz/product/adafruit-rfm95w-lora-radio-transceiver-breakout-868-or-915-mhz)
 - [ ] [Bluetooth module]()
 - [ ] [Motion sensor x5]()
+- [ ] [Protective eyewear]()
 ***
 ### Stuff to order from NiceGear - Rob
 - [x] <del>Bluetooth modules</del> <-- Arrived
