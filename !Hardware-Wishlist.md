@@ -27,6 +27,7 @@ mecha4makers.co.nz
 - [ ] [MMA8452q Accelerometer](https://nicegear.nz/product/triple-axis-accelerometer-breakout-mma8452q)
 - [ ] [SparkFun 9 Degrees of Freedom IMU Breakout - LSM9DS1](https://nicegear.nz/product/sparkfun-9-degrees-of-freedom-imu-breakout-lsm9ds1)
 - [ ] [MS5607-02BA03 Pressure sensor](https://www.digikey.co.nz/product-detail/en/te-connectivity-measurement-specialties/MS560702BA03-50/223-1198-1-ND/4700921)
+- [ ] [LoRa Module](https://nicegear.nz/product/adafruit-rfm95w-lora-radio-transceiver-breakout-868-or-915-mhz)
 ***
 ### Stuff to order from NiceGear - Rob
 - [x] <del>Bluetooth modules</del> <-- Arrived
