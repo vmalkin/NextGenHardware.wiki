@@ -29,6 +29,7 @@ mecha4makers.co.nz
 - [ ] [MS5607-02BA03 Pressure sensor](https://www.digikey.co.nz/product-detail/en/te-connectivity-measurement-specialties/MS560702BA03-50/223-1198-1-ND/4700921)
 - [ ] [LoRa Module](https://nicegear.nz/product/adafruit-rfm95w-lora-radio-transceiver-breakout-868-or-915-mhz)
 - [ ] [Bluetooth module]()
+- [ ] [Motion sensor x5]()
 ***
 ### Stuff to order from NiceGear - Rob
 - [x] <del>Bluetooth modules</del> <-- Arrived
