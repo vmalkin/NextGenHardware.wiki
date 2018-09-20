@@ -28,7 +28,8 @@ mecha4makers.co.nz
 - [x] [SparkFun 9 Degrees of Freedom IMU Breakout - LSM9DS1](https://nicegear.nz/product/sparkfun-9-degrees-of-freedom-imu-breakout-lsm9ds1)
 - [ ] [MS5607-02BA03 Pressure sensor](https://www.digikey.co.nz/product-detail/en/te-connectivity-measurement-specialties/MS560702BA03-50/223-1198-1-ND/4700921)
 - [x] [LoRa Module](https://nicegear.nz/product/adafruit-rfm95w-lora-radio-transceiver-breakout-868-or-915-mhz)
-- [ ] [Bluetooth module]()
+- [ ] [Bluetooth module x2]()
+- [ ] [MicroSD Card for Raspbian]()
 - [ ] [Motion sensor x5]()
 - [ ] [Protective eyewear]()
 ***
