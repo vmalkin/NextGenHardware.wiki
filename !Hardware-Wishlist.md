@@ -50,6 +50,7 @@ mecha4makers.co.nz
 * Assorted cables - $50
 * Large breadboards - $20
 
-## FInal Hardware Purchases
-###Sunny
-https://nicegear.nz/product/adafruit-rfm95w-lora-radio-transceiver-breakout-868-or-915-mhz
+## Final Hardware Purchases
+Sunny - https://nicegear.nz/product/adafruit-rfm95w-lora-radio-transceiver-breakout-868-or-915-mhz
+Aaron - 
+Ninh - 
