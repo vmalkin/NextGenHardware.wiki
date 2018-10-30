@@ -51,4 +51,5 @@ mecha4makers.co.nz
 * Large breadboards - $20
 
 ## FInal Hardware Purchases
-###Sunny - https://nicegear.nz/product/adafruit-rfm95w-lora-radio-transceiver-breakout-868-or-915-mhz
+###Sunny
+https://nicegear.nz/product/adafruit-rfm95w-lora-radio-transceiver-breakout-868-or-915-mhz
